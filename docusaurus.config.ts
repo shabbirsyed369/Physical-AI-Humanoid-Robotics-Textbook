@@ -15,14 +15,14 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://<YOUR-GITHUB-USERNAME>.github.io',
+  url: 'https://shabbirsyed369.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<YOUR-REPO-NAME>/'
-  baseUrl: '/<YOUR-REPO-NAME>/',
+  baseUrl: '/Physical-AI-Humanoid-Robotics-Textbook/',
 
   // GitHub pages deployment config.
-  organizationName: '<YOUR-GITHUB-USERNAME>', // Usually your GitHub org/user name.
-  projectName: '<YOUR-REPO-NAME>', // Usually your repo name.
+  organizationName: 'shabbirsyed369', // Usually your GitHub org/user name.
+  projectName: 'Physical-AI-Humanoid-Robotics-Textbook', // Usually your repo name.
   trailingSlash: false,
 
   onBrokenLinks: 'throw',
